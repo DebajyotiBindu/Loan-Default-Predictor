@@ -6,3 +6,6 @@ seaborn
 scikit-learn
 jupyter
 tensorflow
+joblib
+fastapi
+uvicorn
