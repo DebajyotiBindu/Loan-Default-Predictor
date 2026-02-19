@@ -14,22 +14,27 @@ This project processes borrower data (FICO scores, debt-to-income ratios, etc.) 
 1. Installation
 Clone the project and install the required packages:
 
-`pip install -r requirements.txt`
+<pre>
+pip install -r requirements.txt
+</pre>
 
 2. Training the Model
 To retrain the model or update weights:
-
-`python src/model_training/modelling.py`
+<pre>
+python src/model_training/modelling.py
+</pre>
 
 3. Launching the API
 Start the FastAPI server using Uvicorn:
-
-`python main.py`
-`The server will start at http://127.0.0.1:8000.`
-
+<pre>
+python main.py
+The server will start at http://127.0.0.1:8000.
+</pre>
 4. Testing
 Access the interactive API documentation at:
-`http://127.0.0.1:8000/docs`
+<pre>
+http://127.0.0.1:8000/docs
+</pre>
 
 ### Model Performance
 To handle the imbalance in the dataset (fewer defaults than successful payments), the model uses:
